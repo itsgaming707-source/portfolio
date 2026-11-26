@@ -123,36 +123,6 @@
           "note": ""
         }
       ]
-    },
-    {
-      "id": "cat-4",
-      "title": "Tools",
-      "skills": [
-        {
-          "id": "skill-5",
-          "name": "Git & GitHub",
-          "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg",
-          "note": ""
-        }
-      ]
-    },
-    {
-      "id": "cat-5",
-      "title": "AI & Automation",
-      "skills": [
-        {
-          "id": "skill-6",
-          "name": "ChatGPT",
-          "icon": "chatgpt-svg",
-          "note": ""
-        },
-        {
-          "id": "skill-7",
-          "name": "Claude",
-          "icon": "/logo/claude_logo.jpg",
-          "note": ""
-        }
-      ]
     }
   ],
   "certifications": [
