@@ -73,24 +73,6 @@
       "githubUrl": "https://github.com/nikhilydv1026/zepto-sql-data-analysis",
       "demoUrl": "",
       "accentColor": "zinc"
-    },
-    {
-      "id": "proj-4",
-      "title": "Spam Detection Using Naive Bayes",
-      "description": "Built a spam classification system from scratch using pure Python without any machine learning libraries.",
-      "tags": [
-        "Python",
-        "Probability",
-        "NLP"
-      ],
-      "insights": [
-        "Implemented Naive Bayes with Laplace smoothing",
-        "Used log-space computation for numerical stability",
-        "Classifies messages with probability-based scoring"
-      ],
-      "githubUrl": "https://github.com/nikhilydv1026/spam-detection-naive-bayes",
-      "demoUrl": "",
-      "accentColor": "emerald"
     }
   ],
   "skillCategories": [
