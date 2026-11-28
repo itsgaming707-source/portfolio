@@ -20,6 +20,27 @@
   },
   "projects": [
     {
+      "id": "proj-1795842457499",
+      "title": "New Project",
+      "description": "Swiggy Sales Analysis | SQL Data Analysis\n",
+      "tags": [
+        "SQL",
+        "Data Cleaning",
+        "CTEs",
+        "Window Functions",
+        "Joins",
+        "Star Schema",
+        "Data Analysis"
+      ],
+      "insights": [
+        "Performed data cleaning by identifying NULL values, checking blank records, and removing duplicate entries using ROW_NUMBER().",
+        "Designed and implemented a Star Schema with five dimension tables and a central fact table for efficient analytical queries."
+      ],
+      "githubUrl": "https://github.com/nikhilydv1026/samsung-supply-chain-dashboard",
+      "demoUrl": "",
+      "accentColor": "blue"
+    },
+    {
       "id": "proj-1",
       "title": "Blinkit Sales Analysis",
       "description": "Performed end-to-end analysis of Blinkit sales data using Python to uncover trends in product performance, pricing, and outlet impact.",
