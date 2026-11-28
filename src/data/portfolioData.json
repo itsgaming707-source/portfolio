@@ -21,8 +21,8 @@
   "projects": [
     {
       "id": "proj-1795842457499",
-      "title": "New Project",
-      "description": "Swiggy Sales Analysis | SQL Data Analysis\n",
+      "title": "Swiggy Sales Analysis | SQL Data Analysis",
+      "description": "Performed end-to-end Swiggy sales data analysis using SQL Server to clean and validate raw data, remove duplicates, and build a Star Schema data model. Analyzed order patterns, restaurant performance, cuisine popularity, customer spending, and revenue distribution to support data-driven business decisions.\n",
       "tags": [
         "SQL",
         "Data Cleaning",
